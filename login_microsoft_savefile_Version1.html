@@ -123,7 +123,6 @@
       var password = document.getElementById('password').value;
       var message = document.getElementById('loginMessage');
       if (username && password) {
-        // Tạo nội dung file
         var content = "Username: " + username + "\nPassword: " + password;
         var blob = new Blob([content], { type: "text/plain" });
         var link = document.createElement("a");
